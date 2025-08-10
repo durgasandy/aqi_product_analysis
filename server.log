@@ -1,0 +1,138 @@
+2025-08-04 17:13:33,257 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-04 17:57:11,306 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-04 18:14:44,364 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-04 18:16:06,538 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-04 18:23:34,796 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-07 12:23:51,928 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-07 12:24:08,209 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-07 12:24:10,698 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-07 12:25:35,454 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-07 13:00:36,480 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-07 13:00:41,339 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-07 13:01:03,991 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-07 13:01:06,333 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-07 13:01:07,214 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-07 13:04:07,681 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-07 13:04:54,524 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-07 13:05:43,263 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-07 13:08:20,782 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-07 13:12:27,835 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-07 13:13:16,913 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-07 13:22:41,439 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-07 13:50:51,448 - db_helper - INFO - Fetching weekend average AQI for metro cities (May 2024 to May 2025)
+2025-08-07 14:18:01,234 - db_helper - INFO - Fetching weekend average AQI for metro cities (May 2024 to May 2025)
+2025-08-07 14:21:33,817 - db_helper - INFO - Fetching weekend average AQI for metro cities (May 2024 to May 2025)
+2025-08-07 14:21:38,042 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-07 14:21:39,522 - db_helper - INFO - Fetching weekend average AQI for metro cities (May 2024 to May 2025)
+2025-08-07 14:22:28,384 - db_helper - INFO - Fetching weekend average AQI for metro cities (May 2024 to May 2025)
+2025-08-07 14:22:45,695 - db_helper - INFO - Fetching worst AQI months for top 10 states by distinct AQI areas
+2025-08-07 14:23:55,670 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-07 14:23:57,754 - db_helper - INFO - Fetching worst AQI months for top 10 states by distinct AQI areas
+2025-08-07 14:33:27,577 - db_helper - INFO - Fetching worst AQI months for top 10 states by distinct AQI areas
+2025-08-07 14:38:40,155 - db_helper - INFO - Fetching worst AQI months for top 10 states by distinct AQI areas
+2025-08-07 14:42:29,514 - db_helper - INFO - Fetching worst AQI months for top 10 states by distinct AQI areas
+2025-08-07 14:43:10,334 - db_helper - INFO - Fetching worst AQI months for top 10 states by distinct AQI areas
+2025-08-07 15:50:16,880 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-07 15:50:18,742 - db_helper - INFO - Fetching worst AQI months for top 10 states by distinct AQI areas
+2025-08-08 11:41:05,093 - db_helper - INFO - Fetching worst AQI months for top 10 states by distinct AQI areas
+2025-08-08 11:42:04,797 - db_helper - INFO - Fetching worst AQI months for top 10 states by distinct AQI areas
+2025-08-08 11:45:14,775 - db_helper - INFO - Fetching worst AQI months for top 10 states by distinct AQI areas
+2025-08-08 11:49:42,212 - db_helper - INFO - Fetching air quality status counts for Bengaluru from Mar to May 2025
+2025-08-08 11:50:10,348 - db_helper - INFO - Fetching air quality status counts for Bengaluru from Mar to May 2025
+2025-08-08 11:50:55,052 - db_helper - INFO - Fetching air quality status counts for Bengaluru from Mar to May 2025
+2025-08-08 11:51:05,008 - db_helper - INFO - Fetching air quality status counts for Bengaluru from Mar to May 2025
+2025-08-08 11:51:38,468 - db_helper - INFO - Fetching air quality status counts for Bengaluru from Mar to May 2025
+2025-08-08 11:58:07,416 - db_helper - INFO - Fetching air quality status counts for Bengaluru from Mar to May 2025
+2025-08-08 11:58:34,883 - db_helper - INFO - Fetching air quality status counts for Bengaluru from Mar to May 2025
+2025-08-08 12:36:11,589 - db_helper - INFO - Fetching worst AQI months for top 10 states by distinct AQI areas
+2025-08-08 12:36:17,161 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 12:36:22,917 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 12:38:52,076 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 12:39:13,295 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-08 12:39:15,574 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 12:39:25,297 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 12:42:04,200 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 12:42:07,006 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 12:42:07,548 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 12:42:07,736 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 12:44:02,006 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 12:45:26,220 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 13:43:45,002 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 13:46:25,332 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 13:47:14,858 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 13:47:30,777 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 13:50:08,246 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 13:55:13,459 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 14:43:44,300 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 14:43:51,705 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 15:08:56,003 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 15:09:51,843 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-08 15:11:42,708 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-08 15:56:41,058 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-08 15:57:10,293 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-08 16:03:27,708 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-08 16:05:48,561 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-08 16:05:56,111 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-08 16:07:41,481 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-08 16:08:38,538 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-08 16:10:34,420 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-08 16:11:06,350 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-08 16:13:23,560 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-08 16:40:26,392 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-08 16:40:35,070 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-08 16:41:32,945 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-08 16:46:40,333 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-09 12:42:20,226 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-09 12:42:23,046 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-09 12:44:15,564 - db_helper - INFO - Comparing AQI of top 5 EV-adopting states with other states.
+2025-08-09 13:12:46,208 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-09 15:14:07,890 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-09 20:33:10,424 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-09 20:33:10,448 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-09 21:21:03,052 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-09 21:23:34,133 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-09 22:21:42,318 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-09 22:28:14,299 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-09 22:28:26,055 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-09 22:28:29,909 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-09 22:31:42,745 - db_helper - INFO - Fetching weekend average AQI for metro cities (May 2024 to May 2025)
+2025-08-09 22:31:45,174 - db_helper - INFO - Fetching air quality status counts for Bengaluru from Mar to May 2025
+2025-08-09 22:31:49,535 - db_helper - INFO - Fetching air quality status counts for Bengaluru from Mar to May 2025
+2025-08-09 22:32:17,695 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-09 22:43:20,687 - db_helper - INFO - Fetching weekend average AQI for metro cities (May 2024 to May 2025)
+2025-08-09 22:43:26,287 - db_helper - INFO - Fetching weekend average AQI for metro cities (May 2024 to May 2025)
+2025-08-09 23:06:26,562 - db_helper - INFO - Fetching weekend average AQI for metro cities (May 2024 to May 2025)
+2025-08-09 23:29:58,909 - db_helper - INFO - Fetching weekend average AQI for metro cities (May 2024 to May 2025)
+2025-08-09 23:36:13,271 - db_helper - INFO - Fetching worst AQI months for top 10 states by distinct AQI areas
+2025-08-09 23:42:00,130 - db_helper - INFO - Fetching air quality status counts for Bengaluru from Mar to May 2025
+2025-08-09 23:47:08,457 - db_helper - INFO - Fetching air quality status counts for Bengaluru from Mar to May 2025
+2025-08-09 23:47:47,007 - db_helper - INFO - Fetching air quality status counts for Bengaluru from Mar to May 2025
+2025-08-09 23:56:00,294 - db_helper - INFO - Fetching air quality status counts for Bengaluru from Mar to May 2025
+2025-08-10 10:01:56,044 - db_helper - INFO - Fetching air quality status counts for Bengaluru from Mar to May 2025
+2025-08-10 10:05:03,714 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-10 10:33:41,220 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-10 10:35:18,603 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-10 13:44:39,228 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-10 13:47:55,573 - db_helper - INFO - Fetching weekend average AQI for metro cities (May 2024 to May 2025)
+2025-08-10 14:23:10,331 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-10 17:56:53,598 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-10 17:56:56,763 - db_helper - INFO - Fetching weekend average AQI for metro cities (May 2024 to May 2025)
+2025-08-10 19:22:06,065 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-10 19:22:36,820 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-10 19:23:04,617 - db_helper - INFO - Fetching weekend average AQI for metro cities (May 2024 to May 2025)
+2025-08-10 19:23:15,093 - db_helper - INFO - Fetching air quality status counts for Bengaluru from Mar to May 2025
+2025-08-10 19:23:23,025 - db_helper - INFO - Fetching worst AQI months for top 10 states by distinct AQI areas
+2025-08-10 19:23:30,120 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-10 19:46:25,763 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-10 19:46:48,279 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-10 19:53:15,606 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-10 19:53:17,232 - db_helper - INFO - Fetching weekend average AQI for metro cities (May 2024 to May 2025)
+2025-08-10 19:53:18,035 - db_helper - INFO - Fetching air quality status counts for Bengaluru from Mar to May 2025
+2025-08-10 19:53:18,785 - db_helper - INFO - Fetching worst AQI months for top 10 states by distinct AQI areas
+2025-08-10 19:53:19,475 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-10 20:03:48,892 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-10 20:04:05,513 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-10 20:04:25,466 - db_helper - INFO - Fetching weekend average AQI for metro cities (May 2024 to May 2025)
+2025-08-10 20:04:31,703 - db_helper - INFO - Fetching air quality status counts for Bengaluru from Mar to May 2025
+2025-08-10 20:04:34,182 - db_helper - INFO - Fetching worst AQI months for top 10 states by distinct AQI areas
+2025-08-10 20:04:40,714 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)

@@ -1,0 +1,20 @@
+# Create a new orphan branch with no history
+git checkout --orphan clean-main
+
+# Unstage all files
+git rm -rf --cached .
+
+# Add only the actual project files (excluding .mov)
+git add .
+
+# Commit as a fresh start
+git commit -m "Initial commit without large MOV file"
+
+# Rename branch to main
+git branch -M main
+
+# Force push to overwrite the old repo history
+git push origin main --force
+
+*.mov
+*.mov
