@@ -136,3 +136,8 @@
 2025-08-10 20:04:31,703 - db_helper - INFO - Fetching air quality status counts for Bengaluru from Mar to May 2025
 2025-08-10 20:04:34,182 - db_helper - INFO - Fetching worst AQI months for top 10 states by distinct AQI areas
 2025-08-10 20:04:40,714 - db_helper - INFO - Fetching top 2 diseases per state with average AQI (last 3 years)
+2025-08-22 11:41:34,327 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-22 11:44:01,574 - db_helper - INFO - ffetch_top5_aqi_value
+2025-08-22 11:45:07,253 - db_helper - INFO - Fetching weekend average AQI for metro cities (May 2024 to May 2025)
+2025-08-22 11:46:33,694 - db_helper - INFO - Fetching air quality status counts for Bengaluru from Mar to May 2025
+2025-08-22 11:47:08,490 - db_helper - INFO - Fetching worst AQI months for top 10 states by distinct AQI areas
